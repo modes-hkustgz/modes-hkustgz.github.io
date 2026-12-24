@@ -26,7 +26,7 @@ Data-driven Optimization, Computational Game Theory, Mechanism Design, Transport
 ### Implications of AI Agent Technologies for Transportation Systems
 - Connected and Automated Vehicles
 - Electric Vehicles
-- UAVs & EVOLs
+- UAVs & eVTOLs
 
 ### Platform-based Mobility and Delivery Services
 - Pricing Mechanisms
