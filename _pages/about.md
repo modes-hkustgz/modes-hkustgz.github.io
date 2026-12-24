@@ -27,12 +27,12 @@ Led by Dr. Xiaotong Sun, the Lab of **Mobility Optimization and DEcision Science
     <summary style="cursor:pointer; margin:1em 0">Show earlier updates and publications</summary>
   {% endif %}
   <article style="padding: .8em 0; border-bottom: 1px solid #ddd">
-    <small>{{ item.date | date: "%B %d, %Y" }}{% if item.collection == 'publications' and item.newly_accepted != true %} · {% if item.accepted %}Accepted by {% endif %}{{ item.venue | escape }}{% endif %}</small>
+    <small>{{ item.date | date: "%B %d, %Y" }}{% if item.collection == 'publications' and item.newly_accepted != true %} · {% if item.accepted %}Accepted by {% endif %}<em>{{ item.venue | escape }}</em>{% endif %}</small>
     <h3 style="margin: .3em 0; font-size: 1em">
       {% if item.collection == 'publications' %}
-        <a href="{{ '/publications/' | relative_url }}#{{ item.url | slugify }}">{% if item.newly_accepted %}Newly accepted by {{ item.venue | escape }} — {% endif %}{{ item.title | escape }}</a>
+        <a href="{{ '/publications/' | relative_url }}#{{ item.url | slugify }}">{% if item.newly_accepted %}Newly accepted by <em>{{ item.venue | escape }}</em> — {% endif %}{{ item.title | escape }}</a>
       {% else %}
-        <a href="{{ item.url | relative_url | escape }}">{{ item.title | escape }}</a>
+        <a href="{{ item.url | relative_url | escape }}">{{ item.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}</a>
       {% endif %}
     </h3>
   </article>
