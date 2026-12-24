@@ -8,6 +8,7 @@ author_profile: true
 {% include base_path %}
 
 {% include modes-feed.html %}
+<div class="modes-news">
 {% for post in feed %}
   {% if post.collection == 'publications' %}
     <div class="list__item">
@@ -21,3 +22,4 @@ author_profile: true
     {% include archive-single.html %}
   {% endif %}
 {% endfor %}
+</div>

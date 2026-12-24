@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: single
 title: "INTR Academic Star Gathering – Spotlight Poster Event (Oct 29, 2025)"
 collection: updates
 date: 2025-10-31

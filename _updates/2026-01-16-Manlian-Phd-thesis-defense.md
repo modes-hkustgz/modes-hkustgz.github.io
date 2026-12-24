@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: single
 title: "Manlian defended his doctoral dissertation entitled “On the Viability of Mobility-as-a-Service Integration: Equilibrium Analyses and Empirical Evidence”."
 collection: updates
 date: 2026-01-16

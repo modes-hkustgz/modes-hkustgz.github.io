@@ -245,6 +245,11 @@ collections:
 
 # These settings control how pages and collections are included in the site
 defaults:
+  - scope:
+      path: ""
+      type: updates
+    values:
+      layout: single
   # _posts
   - scope:
       path: ""

@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: single
 title: "MODES attended the 29th HKSTS Conference at Hong Kong SAR (8-9 December, 2025)."
 collection: updates
 date: 2025-12-8
