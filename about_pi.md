@@ -54,7 +54,3 @@ Optimization, Game Theory, Mechanism Design, Data-driven Approaches, Transportat
 - **The Municipal Key Laboratory of Guangzhou**, Guangzhou Seamless Connectivity and Connected Intelligence Municipal Key Laboratory, co-I, *completed*.
 
 For more details, please check our [Updates](/updates/) or [Publications](/publications/) pages.
-
-{% for post in site.about_pi %}
-  {% include archive-single.html %}
-{% endfor %}

@@ -1,0 +1,3 @@
+{% assign news = site.updates | where_exp: "item", "item.covered_by_publication != true" %}
+{% assign papers = site.publications | uniq: "url" %}
+{% assign feed = news | concat: papers | sort: "date" | reverse %}

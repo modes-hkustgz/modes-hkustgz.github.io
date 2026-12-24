@@ -7,7 +7,8 @@ excerpt: 'This paper focuses on joint operation planning for semi-autonomous tru
 date: 2023-03-01
 venue: 'Transportmetrica A: Transport Science'
 slidesurl: 'http://academicpages.github.io/files/slides3.pdf'
-paperurl: 'http://academicpages.github.io/files/paper3.pdf'
+authors: "Hao, Y., Chen, Z., Jin, J., Sun, X."
+paperurl: https://doi.org/10.1080/23249935.2023.2266041
 citation: 'Hao, Y., Chen, Z., Jiangang Jin, Sun, X. (2023). "Joint operation planning of drivers and trucks for semi-autonomous truck platooning." <i>Transportmetrica A: Transport Science</i>. [TransA]'
 ---
 Hao, Y., Chen, Z*., Jiangang Jin, Sun, X. (2023). Joint operation planning of drivers and trucks for semi-autonomous truck platooning. Transportmetrica A: Transport Science. [TransA]

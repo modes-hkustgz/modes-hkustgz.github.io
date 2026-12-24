@@ -5,32 +5,20 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
+{% assign papers = site.publications | uniq: "url" | sort: "date" | reverse %}
+{% for category in site.publication_category %}
+  {% assign entries = papers | where: "category", category[0] %}
+  {% if entries.size > 0 %}
+    <h2>{{ category[1].title }}</h2>
+    {% for post in entries %}
+      <article id="{{ post.url | slugify }}" style="scroll-margin-top: 6em; padding: 1em 0; border-top: 1px solid #ddd">
+        <h3 style="margin: 0 0 .35em; font-size: 1.05em">{{ post.title | escape }}</h3>
+        <div>{{ post.authors | default: post.author | escape }}</div>
+        {% assign year = post.issue_date | default: post.date | date: "%Y" %}
+        {% assign year = post.publication_year | default: year %}
+        <div><em>{{ post.venue | escape }}</em>{% if post.volume_pages %}, {{ post.volume_pages }}{% endif %} · {% if post.accepted and post.volume_pages == nil and post.issue_date == nil %}Accepted {% endif %}<time datetime="{{ year }}">{{ year }}</time></div>
+        {% if post.paperurl %}<a href="{{ post.paperurl | escape }}">Download Paper</a>{% endif %}
+      </article>
     {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+  {% endif %}
+{% endfor %}
