@@ -1,5 +1,5 @@
 ---
-title: "Manlian and Haoyu's article has been accepted for publication in *Transportation Research Part C: Emerging Technologies*. (Acceptance date: July 1, 2026)"
+title: "Newly accepted by *Transportation Research Part C: Emerging Technologies* — Static-to-dynamic modeling of the coupled mobility-as-a-service subscriptions and travel choices"
 collection: updates
 covered_by_publication: true
 date: 2026-07-1

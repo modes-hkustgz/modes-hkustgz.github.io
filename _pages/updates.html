@@ -14,7 +14,7 @@ author_profile: true
     <div class="list__item">
       <article class="archive__item">
         <h2 class="archive__item-title"><a href="{{ '/publications/' | relative_url }}#{{ post.url | slugify }}">{% if post.newly_accepted %}Newly accepted by <em>{{ post.venue | escape }}</em> — {% endif %}{{ post.title | escape }}</a></h2>
-        <p class="page__date"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%B %d, %Y" }}</time>{% if post.newly_accepted %} · {{ post.authors | escape }}{% else %} · {% if post.accepted %}Accepted by {% endif %}<em>{{ post.venue | escape }}</em>{% endif %}</p>
+        <p class="page__date"><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%B %d, %Y" }}</time>{% if post.newly_accepted %} · {{ post.news_authors | default: post.authors | escape }}{% else %} · {% if post.accepted %}Accepted by {% endif %}<em>{{ post.venue | escape }}</em>{% endif %}</p>
         {% if post.news_url %}<a href="{{ post.news_url | relative_url | escape }}">Read announcement</a>{% endif %}
       </article>
     </div>

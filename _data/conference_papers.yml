@@ -1,0 +1,28 @@
+- venue: "2024 35th IEEE Intelligent Vehicles Symposium (IV)"
+  dates: "June 2–5, 2024"
+  location: "Jeju Island, South Korea"
+  papers:
+    - title: "Dedicated Lane Planning for Autonomous Truck Fleets under Hours-of-Service Regulations"
+      authors: "Zeng, Z.<sup>^</sup>, <strong>Sun, X.<sup>*</sup></strong>, Luo, Q.<sup>^</sup>"
+    - title: "Hierarchical Uncertainty-aware Autonomous Driving in Lane-changing Scenarios: Behavior Prediction and Motion Planning"
+      authors: "Yao, R.<sup>#</sup>, <strong>Sun, X.<sup>*</sup></strong>"
+    - title: "Deception for Advantage in Connected and Automated Vehicle Decision-Making Games"
+      authors: "Li, H.<sup>#</sup>, Huang, H.<sup>^*</sup>, <strong>Sun, X.</strong>, Li, X.<sup>^</sup>"
+- venue: "American Society of Civil Engineers (ASCE) Geo-Congress 2024"
+  dates: "February 25–28, 2024"
+  location: "Vancouver, BC, Canada"
+  papers:
+    - title: "Downdrag Analysis on Piles by Cyclic Hyperbolic t-z Curves"
+      authors: "Hryciw, R.<sup>^*</sup>, Plescher, R.<sup>^</sup>, <strong>Sun, X.</strong>"
+- venue: "27th International Conference of the Hong Kong Society for Transportation Studies (HKSTS)"
+  dates: "December 11–12, 2023"
+  location: "Hong Kong"
+  papers:
+    - title: "Optimal Reservation Policy for Metro Passenger Flow Management"
+      authors: "Mo, H.<sup>#</sup>, <strong>Sun, X.<sup>*</sup></strong>, Abdolmaleki, M.<sup>^</sup>"
+- venue: "2021 IEEE International Intelligent Transportation Systems Conference (ITSC)"
+  dates: "September 19–22, 2021"
+  location: "Indianapolis, IN, USA"
+  papers:
+    - title: "Real-Time Cross-Fleet Pareto-Improving Truck Platoon Coordination"
+      authors: "Johansson, A.<sup>^</sup>, <strong>Sun, X.</strong>, Martensson, J.<sup>^*</sup>, Yin, Y.<sup>&amp;</sup>"

@@ -2,7 +2,8 @@
 title: "Static-to-dynamic modeling of the coupled mobility-as-a-service subscriptions and travel choices"
 collection: publications
 news_url: /updates/2026-7-1-Manlian-Article-accepted-TRC
-accepted: true
+newly_accepted: true
+news_authors: "Manlian Pan, Xiaotong Sun, and Haoyu Mo"
 volume_pages: "191, 105847"
 category: manuscripts
 permalink: /publication/2026-07-1-Static-to-dynamic-modeling-of-the-coupled-mobility-as-a-service

@@ -8,7 +8,19 @@ author_profile: true
 {% assign papers = site.publications | uniq: "url" | sort: "date" | reverse %}
 {% for category in site.publication_category %}
   {% assign entries = papers | where: "category", category[0] %}
-  {% if entries.size > 0 %}
+  {% if category[0] == 'conferences' and site.data.conference_papers %}
+    <h2 id="conference-papers">{{ category[1].title }}</h2>
+    {% for meeting in site.data.conference_papers %}
+      {% for paper in meeting.papers %}
+        <article style="padding: 1em 0; border-top: 1px solid #ddd">
+          <h3 style="margin: 0 0 .35em; font-size: 1.05em">{{ paper.title | escape }}</h3>
+          <div>{{ paper.authors }}</div>
+          <div><em>{{ meeting.venue | escape }}</em></div>
+          <div>{{ meeting.dates | escape }} · {{ meeting.location | escape }}</div>
+        </article>
+      {% endfor %}
+    {% endfor %}
+  {% elsif entries.size > 0 %}
     <h2>{{ category[1].title }}</h2>
     {% for post in entries %}
       <article id="{{ post.url | slugify }}" style="scroll-margin-top: 6em; padding: 1em 0; border-top: 1px solid #ddd">
