@@ -16,6 +16,12 @@ layout: default
   {% include sidebar.html %}
 
   <div class="archive">
+    {% if page.group_photo %}
+      <figure style="display:block; margin:0 0 1.5em">
+        <img src="{{ page.group_photo | relative_url }}" width="5760" height="3840" alt="MODES group members together on the beach" style="display:block; width:100%; height:auto; margin:0">
+        <figcaption style="margin:.55em 0 0; text-align:center; font-style:normal; font-size:.85em">{{ page.group_caption | escape }}</figcaption>
+      </figure>
+    {% endif %}
     {% unless page.header.overlay_color or page.header.overlay_image %}
       <h1 class="page__title">{{ page.title }}</h1>
     {% endunless %}

@@ -8,7 +8,7 @@ role: Ph.D. Student
 bio: "Manlian received her bachelor’s degree in Construction Management from Sichuan University in 2021. Her research interests include pricing/cost allocation in the context of Mobility-as-a-Service (MaaS) and transportation systems modeling."
 status: alumni
 category: phd
-first_position: "Postdoctoral Research Fellow, South Grid & Zhejiang University"
+first_position: "Postdoctoral Research Fellow, China South Grid & Zhejiang University"
 ---
 
 # Manlian Pan (Graduated in 2026)
