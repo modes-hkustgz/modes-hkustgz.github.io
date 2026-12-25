@@ -1,6 +1,8 @@
 ---
 layout: single
-title: "Miaowei XI (Graduated in 2025)"
+title: "Miaowei Xi"
+defense_date: "Jul, 2025"
+alumni_order: 3
 author_profile: true
 collection: group
 role: Mphill

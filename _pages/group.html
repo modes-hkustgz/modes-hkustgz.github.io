@@ -136,14 +136,14 @@ group_caption: "The people behind MODES. November 2026."
 
 <!-- Alumni Section -->
 <div class="alumni-section">
-  <h2>Former Students, Postdocs and Visiting Scholars</h2>
+  <h2>Former Students, Postdocs and Visiting Students</h2>
   
   <div class="alumni-categories">
     
     <!-- Former PhD Students -->
     <div class="alumni-category">
       <h3>Former PhD Students</h3>
-      {% assign phd_alumni = site.group | where: 'status', 'alumni' | where: 'category', 'phd' | sort: 'date' | reverse %}
+      {% assign phd_alumni = site.group | where: 'status', 'alumni' | where: 'category', 'phd' | sort: 'alumni_order' %}
       {% for member in phd_alumni %}
         <div class="alumni-member">
           <div class="alumni-name">
@@ -152,8 +152,8 @@ group_caption: "The people behind MODES. November 2026."
             {% else %}
               Dr. {{ member.title }}
             {% endif %}
-            {% if member.graduation_date %}
-              <span class="graduation-date">({{ member.graduation_date }})</span>
+            {% if member.defense_date %}
+              <span class="graduation-date">({{ member.defense_date }}{% if member.co_supervised %}; <em>co-supervised</em>{% endif %})</span>
             {% endif %}
           </div>
           {% if member.first_position %}
@@ -163,10 +163,10 @@ group_caption: "The people behind MODES. November 2026."
       {% endfor %}
     </div>
     
-    <!-- Former Master Students -->
+    <!-- Former Master’s Students -->
     <div class="alumni-category">
-      <h3>Former Master Students</h3>
-      {% assign master_alumni = site.group | where: 'status', 'alumni' | where: 'category', 'master' | sort: 'date' | reverse %}
+      <h3>Former Master’s Students</h3>
+      {% assign master_alumni = site.group | where: 'status', 'alumni' | where: 'category', 'master' | sort: 'alumni_order' %}
       {% for member in master_alumni %}
         <div class="alumni-member">
           <div class="alumni-name">
@@ -175,8 +175,8 @@ group_caption: "The people behind MODES. November 2026."
             {% else %}
               {{ member.title }}
             {% endif %}
-            {% if member.graduation_date %}
-              <span class="graduation-date">({{ member.graduation_date }})</span>
+            {% if member.defense_date %}
+              <span class="graduation-date">({{ member.defense_date }}{% if member.co_supervised %}; <em>co-supervised</em>{% endif %})</span>
             {% endif %}
           </div>
           {% if member.first_position %}
@@ -188,9 +188,9 @@ group_caption: "The people behind MODES. November 2026."
     
     
     
-    <!-- Former Visiting Scholars -->
+    <!-- Former Visiting Students -->
     <div class="alumni-category">
-      <h3>Former Visiting Scholars</h3>
+      <h3>Former Visiting Students</h3>
       {% assign scholar_alumni = site.group | where: 'status', 'alumni' | where: 'category', 'visiting_scholar' | sort: 'date' | reverse %}
       {% for member in scholar_alumni %}
         <div class="alumni-member">

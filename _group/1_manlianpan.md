@@ -1,6 +1,8 @@
 ---
 layout: single
-title: "Manlian Pan (Graduated in 2026)"
+title: "Manlian Pan"
+defense_date: "Jan, 2026"
+alumni_order: 1
 author_profile: true
 collection: group
 role: Ph.D. Student

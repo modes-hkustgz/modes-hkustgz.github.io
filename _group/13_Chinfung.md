@@ -1,6 +1,9 @@
 ---
 layout: single
-title: "Chin Fung Yau (Graduated in 2024, co-supervised)"
+title: "Chin Fung Yau"
+defense_date: "Oct, 2024"
+alumni_order: 6
+co_supervised: true
 author_profile: true
 collection: group
 role: Mphill

@@ -1,6 +1,9 @@
 ---
 layout: single
-title: "Nan Su (Graduated in 2025, co-supervised)"
+title: "Nan Su"
+defense_date: "May, 2025"
+alumni_order: 5
+co_supervised: true
 author_profile: true
 collection: group
 role: Mphill

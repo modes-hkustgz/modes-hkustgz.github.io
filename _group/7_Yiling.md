@@ -1,6 +1,8 @@
 ---
 layout: single
-title: "Yiling Luo (Graduated in 2025)"
+title: "Yiling Luo"
+defense_date: "Jul, 2025"
+alumni_order: 2
 author_profile: true
 collection: group
 role: Mphill Student

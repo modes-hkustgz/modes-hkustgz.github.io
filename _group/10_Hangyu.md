@@ -1,6 +1,8 @@
 ---
 layout: single
-title: "Hangyu Li (Graduated in 2023)"
+title: "Hangyu Li"
+defense_date: "Jun, 2023"
+alumni_order: 7
 author_profile: true
 collection: group
 role: Mphill
