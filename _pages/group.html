@@ -103,7 +103,8 @@ group_caption: "The people behind MODES. November 2026."
 <!-- Current Members Section -->
 <h2>Current Members</h2>
 <div class="current-members">
-  {% for member in site.group %}
+  {% assign ordered_members = site.group | sort: 'path' %}
+  {% for member in ordered_members %}
     {% if member.status == 'current' %}
       <div class="member-card">
         {% if member.photo %}
@@ -166,14 +167,14 @@ group_caption: "The people behind MODES. November 2026."
     <!-- Former Master’s Students -->
     <div class="alumni-category">
       <h3>Former Master’s Students</h3>
-      {% assign master_alumni = site.group | where: 'status', 'alumni' | where: 'category', 'master' | sort: 'alumni_order' %}
+      {% assign master_alumni = site.group | where: 'category', 'master' | where_exp: "member", "member.defense_date != nil"  | sort: 'alumni_order' %}
       {% for member in master_alumni %}
         <div class="alumni-member">
           <div class="alumni-name">
             {% if member.homepage %}
-              <a href="{{ member.homepage }}" target="_blank">{{ member.title }}</a>
+              <a href="{{ member.homepage }}" target="_blank">{{ member.alumni_name | default: member.title }}</a>
             {% else %}
-              {{ member.title }}
+              {{ member.alumni_name | default: member.title }}
             {% endif %}
             {% if member.defense_date %}
               <span class="graduation-date">({{ member.defense_date }}{% if member.co_supervised %}; <em>co-supervised</em>{% endif %})</span>
